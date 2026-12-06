@@ -72,3 +72,57 @@ footer,footer.site-foot{padding-bottom:88px}
 @media(min-width:761px) and (max-width:1240px){footer .wrap{padding-right:80px}}
 .plan,.price{overflow-wrap:break-word;min-width:0}
 @media(min-width:901px){.plans .price.agree{font-size:clamp(22px,2.5vw,32px)}}
+
+/* Homepage redesign: larger wordmark, service icons, sample report, portfolio shots */
+.logo{display:flex;align-items:center;gap:10px;line-height:1;text-decoration:none}
+.logo .logo-mark,.logo img.logo-mark{height:60px;width:auto;max-width:none;object-fit:contain;display:block}
+.logo .wordmark{font-family:"Cormorant Garamond","Noto Serif Armenian",serif;font-size:32px;font-weight:600;color:#0f3d2e;letter-spacing:.01em;line-height:1;font-style:normal}
+.logo .wordmark span{color:#b8913a;font-style:italic}
+@media(max-width:760px){
+  .logo{gap:8px}
+  .logo .logo-mark,.logo img.logo-mark{height:46px}
+  .logo .wordmark{font-size:24px}
+  .nav .wrap{padding-top:10px;padding-bottom:10px}
+}
+
+.sicon{width:64px;height:64px;border-radius:14px;background:#f1ead8;display:flex;align-items:center;justify-content:center;margin:0 0 14px;flex-shrink:0}
+.sicon svg{width:40px;height:40px;display:block}
+.card.service{padding-top:24px}
+
+.dnum{font-family:"Cormorant Garamond","Noto Serif Armenian",serif;font-size:clamp(26px,3vw,34px);line-height:1;color:#0f3d2e;font-weight:600;display:block;margin-top:2px}
+.dcards>div{align-content:start}
+.dcards .up{color:#0f4d3a;font-style:normal;font-size:12px;font-weight:600}
+.dex{margin:12px 0 0;font-size:12px;color:#6b7369;font-style:italic;line-height:1.45}
+.chart{margin-top:14px;border:1px solid #eee4cc;padding:12px 12px 8px}
+.chart svg{display:block;width:100%;height:auto;margin-top:6px}
+.chart-label{font-size:9px;fill:#6b7369;font-family:Inter,sans-serif}
+
+.work-shots{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;margin-top:32px;align-items:start}
+.shot{margin:0}
+.shot a{display:block}
+.shot img{width:100%;height:auto;display:block;background:#f1ead8}
+.shot-desktop img{border:1px solid #e6dcc3;border-radius:8px;box-shadow:0 18px 40px -20px #0f3d2e59;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.shot-product img{border:1px solid #e6dcc3;border-radius:8px;box-shadow:0 14px 32px -22px #0f3d2e55;aspect-ratio:1440/1100;object-fit:cover;object-position:top}
+.shot figcaption{margin-top:10px;font-size:14px;color:#46524b;text-align:center}
+.work-side{display:grid;gap:22px;justify-items:center}
+.phone{background:#0f3d2e;border-radius:30px;padding:14px 12px 18px;box-shadow:0 18px 40px -20px #0f3d2e80;max-width:250px;margin:0 auto}
+.phone:before{content:"";display:block;width:64px;height:5px;border-radius:4px;background:#2b5a48;margin:0 auto 10px}
+.phone img{border-radius:16px;border:0;aspect-ratio:780/1688;object-fit:cover;background:#0f3d2e}
+.shot-mobile{width:100%}
+.work-cards{margin-top:36px}
+@media(max-width:900px){.work-shots{grid-template-columns:1fr}.phone{max-width:230px}}
+@media(max-width:760px){
+  .sicon{width:56px;height:56px;border-radius:12px}
+  .sicon svg{width:34px;height:34px}
+  .dhead{justify-content:flex-start;gap:8px}
+  .dlabel{flex-shrink:0}
+}
+
+.sf-logo{display:inline-flex;align-items:center;gap:10px;background:#faf7ee;border-radius:14px;padding:8px 16px 8px 8px;line-height:1;text-decoration:none}
+.sf-logo .logo-mark,.sf-logo img{height:52px;width:auto;display:block}
+.sf-logo .wordmark{font-family:"Cormorant Garamond","Noto Serif Armenian",serif;font-size:26px;font-weight:600;color:#0f3d2e;font-style:normal}
+.sf-logo .wordmark span{color:#b8913a;font-style:italic}
+@media(max-width:560px){.sf-logo .wordmark{font-size:22px}.sf-logo .logo-mark,.sf-logo img{height:44px}}
+
+/* Taller header (logo + wordmark); keep section titles out from under the sticky nav */
+section[id]{scroll-margin-top:120px}
