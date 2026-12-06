@@ -209,3 +209,18 @@ footer.site-foot{background:var(--bg3);color:var(--txt);border-top:1px solid rgb
 .wa-fab:hover{box-shadow:0 0 0 2px var(--goldl),0 12px 26px -8px #000}
 .price small{font-family:Inter,"Noto Sans Armenian",sans-serif;font-size:15px;font-weight:600;color:var(--muted);letter-spacing:.02em}
 .price small:first-child{margin-right:4px;text-transform:uppercase;font-size:12px;letter-spacing:.12em;color:var(--gold)}
+/* reviews (Dec 2026) */
+#reviews{background:radial-gradient(800px 400px at 20% 0%,rgba(201,164,92,.10),transparent 60%),var(--bg)}
+#review{display:grid;gap:14px;background:rgba(255,255,255,.03);border:1px solid rgba(201,164,92,.35);border-radius:14px;padding:26px}
+#review h3{margin:0 0 4px;font-size:26px}
+.rv-list{display:grid;gap:18px;margin-top:26px}
+.rv-list:empty{display:none}
+.rv-list:not(:empty)+.rv-empty{display:none}
+.rv-empty{margin-top:26px;padding:24px 26px;border:1px dashed rgba(201,164,92,.45);border-radius:12px;color:var(--txt);font-size:18px}
+.rv-note{margin-top:16px;font-size:14px;color:var(--muted)}
+.review{padding:24px 26px;background:linear-gradient(180deg,#0e3328,#0a271f);border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:4px}
+.review .stars{color:var(--gold);letter-spacing:.12em;font-size:18px}
+.review blockquote{margin:10px 0 12px;color:var(--iv);font-size:17px;line-height:1.6}
+.review cite{font-style:normal;color:var(--txt);font-size:14px}.review cite b{color:var(--goldl)}
+.rv-consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;line-height:1.5}
+.rv-consent input{width:18px;height:18px;margin-top:2px;flex:0 0 auto;accent-color:var(--gold);padding:0}
