@@ -237,6 +237,3 @@ footer.site-foot{background:var(--bg3);color:var(--txt);border-top:1px solid rgb
 .rv-cta{margin-top:24px}
 #rvopen{background:transparent;color:var(--goldl);border:1px solid rgba(201,164,92,.6);box-shadow:none}
 #rvopen:hover{background:rgba(201,164,92,.12)}
-body[data-view=home] #reviews.rv-none{display:none}
-body[data-view=home] #reviews .rv-cta,body[data-view=home] #review,body[data-view=home] #rvthanks,body[data-view=home] #rverr{display:none}
-body[data-view=home] #rvlist .review:nth-child(n+4){display:none}
