@@ -224,3 +224,19 @@ footer.site-foot{background:var(--bg3);color:var(--txt);border-top:1px solid rgb
 .review cite{font-style:normal;color:var(--txt);font-size:14px}.review cite b{color:var(--goldl)}
 .rv-consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;line-height:1.5}
 .rv-consent input{width:18px;height:18px;margin-top:2px;flex:0 0 auto;accent-color:var(--gold);padding:0}
+#reviews{padding:64px 0}
+.rv-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 24px;flex-wrap:wrap}
+.rv-head h2{margin:.15em 0 0}
+#reviews .rv-list{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin-top:24px}
+#review{max-width:760px;margin-top:24px;gap:12px;padding:22px}
+#review[hidden]{display:none}
+.rv-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#reviews .note{margin-top:20px;max-width:760px}
+@media(max-width:760px){#reviews{padding:48px 0}.rv-row{grid-template-columns:1fr}}
+#rvopen[hidden]{display:none}
+.rv-cta{margin-top:24px}
+#rvopen{background:transparent;color:var(--goldl);border:1px solid rgba(201,164,92,.6);box-shadow:none}
+#rvopen:hover{background:rgba(201,164,92,.12)}
+body[data-view=home] #reviews.rv-none{display:none}
+body[data-view=home] #reviews .rv-cta,body[data-view=home] #review,body[data-view=home] #rvthanks,body[data-view=home] #rverr{display:none}
+body[data-view=home] #rvlist .review:nth-child(n+4){display:none}
