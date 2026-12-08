@@ -237,3 +237,8 @@ footer.site-foot{background:var(--bg3);color:var(--txt);border-top:1px solid rgb
 .rv-cta{margin-top:24px}
 #rvopen{background:transparent;color:var(--goldl);border:1px solid rgba(201,164,92,.6);box-shadow:none}
 #rvopen:hover{background:rgba(201,164,92,.12)}
+
+/* Local service area lines (homepage hero + footer) */
+.hero .area{margin:16px 0 0;max-width:640px;font-size:16px;line-height:1.55;color:var(--goldl)}
+.hero .area::before{content:"\25C9  ";color:var(--gold)}
+.sf-brand .sf-area{margin:8px 0 0;color:var(--goldl);font-weight:600}
