@@ -242,3 +242,7 @@ footer.site-foot{background:var(--bg3);color:var(--txt);border-top:1px solid rgb
 .hero .area{margin:16px 0 0;max-width:640px;font-size:16px;line-height:1.55;color:var(--goldl)}
 .hero .area::before{content:"\25C9  ";color:var(--gold)}
 .sf-brand .sf-area{margin:8px 0 0;color:var(--goldl);font-weight:600}
+.hero .kicker{font-family:"Cormorant Garamond","Noto Serif Armenian",serif;text-transform:none;letter-spacing:0;font-weight:600;font-size:clamp(42px,6.4vw,76px);line-height:1.05;color:var(--goldl);margin:0 0 .15em}
+.hero h1{font-size:clamp(32px,4.6vw,54px)}
+:lang(hy) .hero .kicker{font-size:clamp(34px,5.4vw,62px);line-height:1.15}
+:lang(hy) .hero h1{font-size:clamp(28px,4vw,46px)}
