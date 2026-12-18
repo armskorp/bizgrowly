@@ -246,3 +246,5 @@ footer.site-foot{background:var(--bg3);color:var(--txt);border-top:1px solid rgb
 .hero h1{font-size:clamp(32px,4.6vw,54px)}
 :lang(hy) .hero .kicker{font-size:clamp(34px,5.4vw,62px);line-height:1.15}
 :lang(hy) .hero h1{font-size:clamp(28px,4vw,46px)}
+/* Services: equal height for all service cards across rows */
+#services .grid.g3{grid-auto-rows:1fr}
