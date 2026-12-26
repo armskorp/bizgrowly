@@ -15,10 +15,10 @@ section{padding:88px 0}.alt{background:#fffdf7;border-top:1px solid #eee4cc;bord
 footer{padding:28px 0;font-size:14px;color:#6b7369;border-top:1px solid #e6dcc3}.fr{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}footer a{text-decoration:underline}
 @media(max-width:900px){.g3,.g4,.plans{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.g3,.g4,.plans,.two{grid-template-columns:1fr}section{padding:60px 0}.hero{padding:70px 0 60px}.burger{display:block}.nav nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;padding:16px 24px 24px;background:#faf6ec;border-bottom:1px solid #e6dcc3}.open .nav nav{display:flex}}
-.langbar{background:#0f3d2e;color:#f3ead2;font-size:13px}.langbar .wrap{display:flex;justify-content:flex-end;gap:4px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}.langbar button{background:none;border:1px solid transparent;color:#f3ead2;font:inherit;padding:4px 10px;cursor:pointer;border-radius:2px}.langbar button:hover{border-color:#b8913a55}.langbar button[aria-pressed=true]{border-color:#d9b65e;color:#d9b65e;font-weight:600}
+.langbar{background:#0f3d2e;color:#f3ead2;font-size:13px}.langbar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}.langbar button{background:none;border:1px solid transparent;color:#f3ead2;font:600 12px/1 Inter,"Noto Sans Armenian",sans-serif;letter-spacing:.12em;padding:6px 10px;cursor:pointer;border-radius:4px;min-width:42px;min-height:34px;display:inline-flex;align-items:center;justify-content:center}.langbar button:hover{border-color:#b8913a88;background:rgba(184,145,58,.12)}.langbar button:focus-visible{outline:2px solid #d9b65e;outline-offset:2px}.langbar button[aria-pressed=true]{border-color:#d9b65e;color:#d9b65e;background:rgba(217,182,94,.14);box-shadow:0 0 0 1px rgba(217,182,94,.35)}
 body{font-family:Inter,"Noto Sans Armenian",sans-serif}h1,h2,h3,.logo,.price,.num{font-family:"Cormorant Garamond","Noto Serif Armenian",serif}
 :lang(hy) h1{font-size:clamp(32px,5vw,58px);line-height:1.15}:lang(hy) h2{font-size:clamp(26px,3.4vw,38px)}
-@media(max-width:760px){.langbar .wrap{justify-content:center}.langbar button{padding:4px 8px}.nav nav{top:100%}}
+@media(max-width:760px){.langbar .wrap{justify-content:center;gap:8px}.langbar button{padding:8px 12px;min-width:46px;min-height:40px;font-size:13px}.nav nav{top:100%}}
 .logo,.nav nav a{white-space:nowrap}html:not([lang=en]) .nav nav{gap:16px;font-size:14px}
 @media(min-width:761px) and (max-width:1180px){html:not([lang=en]) .burger{display:block}html:not([lang=en]) .nav nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;padding:16px 24px 24px;background:#faf6ec;border-bottom:1px solid #e6dcc3}html:not([lang=en]).open .nav nav,html:not([lang=en]) .open .nav nav{display:flex}}
 .nav .wrap{gap:24px}
@@ -139,7 +139,8 @@ p,li,label{color:inherit}
 /* language bar + header */
 .langbar{background:var(--bg3);color:var(--txt);border-bottom:1px solid rgba(201,164,92,.22)}
 .langbar button{color:#cdbf9c}
-.langbar button[aria-pressed=true]{border-color:var(--gold);color:var(--goldl)}
+.langbar button:hover{border-color:rgba(201,164,92,.55);background:rgba(201,164,92,.1);color:var(--goldl)}
+.langbar button[aria-pressed=true]{border-color:var(--gold);color:var(--goldl);background:rgba(201,164,92,.16);box-shadow:0 0 0 1px rgba(201,164,92,.4)}
 .nav{background:rgba(5,24,18,.96);border-bottom:1px solid rgba(201,164,92,.35);box-shadow:0 10px 30px -20px #000}
 .nav nav a{color:#dccfaf}
 .nav nav a:hover,.nav nav a.active{color:var(--goldl)}
