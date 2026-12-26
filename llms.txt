@@ -6,6 +6,7 @@ Bizgrowly works with businesses in four clear steps: an audit of the current web
 
 ## Services
 
+- [SEO & AI search visibility](https://bizgrowly.com/#services): Search optimization, site structure, technical indexing and helpful articles so customers find your business in Google, Bing and AI answers.
 - [Websites, apps & Shopify stores](https://bizgrowly.com/#services): Fast, modern websites and apps launched and connected to payments, booking and analytics, plus Shopify stores built, set up and managed every month.
 - [Instagram, Facebook & Meta Ads](https://bizgrowly.com/#services): Professional business accounts, promotion of your content, and targeted Meta Ads across Instagram and Facebook that bring real customers.
 - [Pinterest articles & promotion](https://bizgrowly.com/#services): Helpful articles and eye-catching pins that keep bringing new visitors to your business.
