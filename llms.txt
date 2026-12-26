@@ -1,0 +1,43 @@
+# Bizgrowly
+
+> Bizgrowly is a digital marketing and website development agency that helps businesses grow online. We build websites, apps and Shopify stores, promote businesses on Instagram, Facebook, Pinterest and Google, and send clear monthly reports. Our website is available in English, Spanish, Armenian and Russian.
+
+Bizgrowly works with businesses in four clear steps: an audit of the current website, social media and Google profile; a short written strategy with priorities; launch and publishing with the client's approval; and a plain-language monthly report of what was done and what comes next.
+
+## Services
+
+- [Websites, apps & Shopify stores](https://bizgrowly.com/#services): Fast, modern websites and apps launched and connected to payments, booking and analytics, plus Shopify stores built, set up and managed every month.
+- [Instagram, Facebook & Meta Ads](https://bizgrowly.com/#services): Professional business accounts, promotion of your content, and targeted Meta Ads across Instagram and Facebook that bring real customers.
+- [Pinterest articles & promotion](https://bizgrowly.com/#services): Helpful articles and eye-catching pins that keep bringing new visitors to your business.
+- [Google Business Profile, Google Ads & Google Analytics](https://bizgrowly.com/#services): An optimized Google Business Profile, review management, targeted Google Ads, and clear Google Analytics tracking.
+
+## Key Pages
+
+- [Home](https://bizgrowly.com/): Overview of Bizgrowly, its services, process, plans and contact form.
+- [Services](https://bizgrowly.com/#services): The services Bizgrowly provides for your business.
+- [Process](https://bizgrowly.com/#process): The four steps: audit, strategy, launch, monthly report.
+- [Contact](https://bizgrowly.com/#contact): Request form and email address.
+- [Blog](https://bizgrowly.com/blog/): Practical guides for business owners.
+- [Privacy Policy](https://bizgrowly.com/privacy.html): How Bizgrowly handles personal data.
+- [Terms of Service](https://bizgrowly.com/terms.html): Terms for using the website and services.
+- [Refund Policy](https://bizgrowly.com/refund.html): Refund terms.
+
+## Blog Guides
+
+- [Google Ads vs. Instagram and Facebook Ads: Which One Should Your Business Try First?](https://bizgrowly.com/blog/google-ads-vs-meta-ads.html): How to choose between Google Search Ads and Instagram and Facebook Ads, what to prepare on the website first, and how to test one channel cleanly.
+- [Shopify Store Checklist: How to Get Your Online Store Ready for Customers](https://bizgrowly.com/blog/shopify-store-checklist.html): Clear product pages, simple navigation, honest shipping and return policies, a smooth mobile checkout and connected store tools.
+- [Less Routine, More Business: Simple Automations That Save You Hours Every Week](https://bizgrowly.com/blog/business-automation-less-routine.html): Practical ways to automate replies, bookings, forms, reminders, social posts and reports so the owner gets time back for customers.
+- [Instagram Profile Checklist: How to Turn Profile Visits into Customer Messages](https://bizgrowly.com/blog/instagram-profile-checklist.html): How to set up the Instagram name, bio, link, highlights and contact buttons so visitors understand the business and reach out.
+- [How to Get More Google Reviews: A Simple, Honest System for Your Business](https://bizgrowly.com/blog/google-reviews-small-business.html): How to ask customers for Google reviews, make leaving one easy, reply to every review and stay within Google's rules.
+- [How to Turn Website Visitors into Customer Inquiries: A Practical Checklist](https://bizgrowly.com/blog/website-more-customer-inquiries.html): Simple steps that help a website turn visitors into calls, messages and booking requests, and how to track which ones work.
+- [How to Read Your Website and Google Stats in 10 Minutes a Month](https://bizgrowly.com/blog/website-google-stats-10-minutes.html): Which Google Analytics and Search Console numbers to check each month, what they mean, and what to change next.
+- [Website or App? How Your Business Can Choose What It Really Needs](https://bizgrowly.com/blog/website-or-app-small-business.html): What a website and a mobile app each do well, which integrations matter, and how to decide step by step.
+- [Pinterest for Your Business: How to Set It Up and Get Traffic to Your Website](https://bizgrowly.com/blog/pinterest-for-small-business.html): How to set up a Pinterest business account, build searchable boards, create pins worth saving and track visitors to the site.
+- [Website Basics for Your Business: What You Need and How to Track Your Visitors](https://bizgrowly.com/blog/small-business-website-essentials.html): Clear messaging, key pages, easy contact, mobile design, and setting up Google Analytics to track visitors.
+- [Instagram for Your Business: A Simple Weekly Content Plan You Can Actually Keep](https://bizgrowly.com/blog/instagram-weekly-content-plan.html): A weekly Instagram plan: set up a clear profile, choose content pillars, batch posts and check what works once a month.
+- [Google Business Profile: A Practical Checklist for Your Business](https://bizgrowly.com/blog/google-business-profile-checklist.html): A step-by-step checklist for setting up and maintaining a Google Business Profile that helps local customers find, trust and contact the business.
+
+## Contact
+
+- Email: hello@bizgrowly.com
+- Contact form: [https://bizgrowly.com/#contact](https://bizgrowly.com/#contact)
